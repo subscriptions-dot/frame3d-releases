@@ -1,8 +1,8 @@
 {
-  "versionCode": 330,
-  "versionName": "1.84-rc203",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc203/Frame3D-quest.apk",
-  "sha256": "9fb377688b3c0f955d6ca5b8278906a51487215a5584ac001a34749cff55c553",
-  "sizeBytes": 223001408,
-  "notes": "The Frame3D website's home page no longer stays at 0 in the headset. With developer mode on, reports are sent by themselves after videos, site VR and problems. New test switch in Settings \u203a Developer: Panel without mipmaps (off)."
+  "versionCode": 331,
+  "versionName": "1.84-rc204",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc204/Frame3D-quest.apk",
+  "sha256": "1fcacf866406afa61e5677584b9f03fd9f12178cecd961195bf5ed209b0c7de4",
+  "sizeBytes": 223002116,
+  "notes": "3D video: shaking a held screen no longer flashes the window behind it; the left stick resizes the screen while a video plays; YouTube films fill the 3D player at their real shape (no black sides)."
 }
