@@ -1,8 +1,8 @@
 {
-  "versionCode": 331,
-  "versionName": "1.84-rc204",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc204/Frame3D-quest.apk",
-  "sha256": "1fcacf866406afa61e5677584b9f03fd9f12178cecd961195bf5ed209b0c7de4",
-  "sizeBytes": 223002116,
-  "notes": "3D video: shaking a held screen no longer flashes the window behind it; the left stick resizes the screen while a video plays; YouTube films fill the 3D player at their real shape (no black sides)."
+  "versionCode": 332,
+  "versionName": "1.84-rc205",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc205/Frame3D-quest.apk",
+  "sha256": "b814ae56d7923717953babf60bc43bb780e90ca7e2f5563a77d73fd29fad664b",
+  "sizeBytes": 223011052,
+  "notes": "RC205: Smart 3D follows motion at once, GPU guard fix, space calm during AI 3D, mic in a box types into it, full address shown"
 }
