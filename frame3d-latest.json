@@ -1,8 +1,8 @@
 {
-  "versionCode": 333,
-  "versionName": "1.84-rc206",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc206/Frame3D-quest.apk",
-  "sha256": "9109ff42125383aeab47e25180a4c808a8a3cb625ae2c658ad4cbdf347731fcb",
-  "sizeBytes": 223020300,
+  "versionCode": 334,
+  "versionName": "1.84-rc207",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc207/Frame3D-quest.apk",
+  "sha256": "c7b93162044d68323088f725a393357f62cc8be38a25180cfd12e169e17b8aa0",
+  "sizeBytes": 223019104,
   "notes": ""
 }
