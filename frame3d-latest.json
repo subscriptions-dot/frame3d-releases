@@ -1,8 +1,8 @@
 {
-  "versionCode": 332,
-  "versionName": "1.84-rc205",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc205/Frame3D-quest.apk",
-  "sha256": "b814ae56d7923717953babf60bc43bb780e90ca7e2f5563a77d73fd29fad664b",
-  "sizeBytes": 223011052,
-  "notes": "RC205: Smart 3D follows motion at once, GPU guard fix, space calm during AI 3D, mic in a box types into it, full address shown"
+  "versionCode": 333,
+  "versionName": "1.84-rc206",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc206/Frame3D-quest.apk",
+  "sha256": "9109ff42125383aeab47e25180a4c808a8a3cb625ae2c658ad4cbdf347731fcb",
+  "sizeBytes": 223020300,
+  "notes": ""
 }
