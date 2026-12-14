@@ -1,8 +1,8 @@
 {
-  "versionCode": 336,
-  "versionName": "1.84-rc209",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc209/Frame3D-quest.apk",
-  "sha256": "c94f44673fb1e4b45190bef5ae8112a9c02c1e8099233249e4ec57003a45d716",
-  "sizeBytes": 223021988,
-  "notes": ""
+  "versionCode": 337,
+  "versionName": "1.84-rc210",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.84-rc210/Frame3D-quest.apk",
+  "sha256": "a8e871eaae4b804975e2f980cc0bd04874cacff775d86dfa4043dbe68c0a0819",
+  "sizeBytes": 223029320,
+  "notes": "Maps now update without a new app."
 }
