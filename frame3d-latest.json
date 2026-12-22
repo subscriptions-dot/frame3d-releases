@@ -1,8 +1,8 @@
 {
-  "versionCode": 340,
-  "versionName": "1.85-rc214",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc214/Frame3D-quest.apk",
-  "sha256": "9f374fe7235255e336c1da4afd1e55a179f1c9bc4e8c2965c6460c89c0e91d9c",
-  "sizeBytes": 224306732,
-  "notes": "Screen card with thick Size and Distance sliders, remembered size and distance, better problem reports. Not yet tested on a headset."
+  "versionCode": 341,
+  "versionName": "1.85-rc215",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc215/Frame3D-quest.apk",
+  "sha256": "c00a64981dec65d2066a49f05c3390bf56d7048dae56e5e9072c279fc0bce9e3",
+  "sizeBytes": 224307952,
+  "notes": "Smart 3D no longer slows to a few depth maps a second in heavy maps, and runs at a steady 72 Hz there. Not yet tested on a headset."
 }
