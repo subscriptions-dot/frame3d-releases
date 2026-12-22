@@ -1,8 +1,8 @@
 {
-  "versionCode": 339,
-  "versionName": "1.85-rc213",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc213/Frame3D-quest.apk",
-  "sha256": "963b8445f39fa1cf8c4ba0de507eb515322d2674f03eba61e7a9f5615a1b71c6",
-  "sizeBytes": 224296328,
-  "notes": "New map: Sunset villa. Window pin, hide and resize fixes. Not yet tested on a headset."
+  "versionCode": 340,
+  "versionName": "1.85-rc214",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc214/Frame3D-quest.apk",
+  "sha256": "9f374fe7235255e336c1da4afd1e55a179f1c9bc4e8c2965c6460c89c0e91d9c",
+  "sizeBytes": 224306732,
+  "notes": "Screen card with thick Size and Distance sliders, remembered size and distance, better problem reports. Not yet tested on a headset."
 }
