@@ -1,8 +1,8 @@
 {
-  "versionCode": 341,
-  "versionName": "1.85-rc215",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc215/Frame3D-quest.apk",
-  "sha256": "c00a64981dec65d2066a49f05c3390bf56d7048dae56e5e9072c279fc0bce9e3",
-  "sizeBytes": 224307952,
-  "notes": "Smart 3D no longer slows to a few depth maps a second in heavy maps, and runs at a steady 72 Hz there. Not yet tested on a headset."
+  "versionCode": 342,
+  "versionName": "1.85-rc216",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc216/Frame3D-quest.apk",
+  "sha256": "605e84751b855c986db809422df103dfcb1ace0bb00d17de25f7d8171030410f",
+  "sizeBytes": 224330290,
+  "notes": "Maps can offer sky, room light and colours. Reports show each map with and without 3D. Includes the 3D depth fix from 341. Not yet tested on a headset."
 }
