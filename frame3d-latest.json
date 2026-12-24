@@ -1,8 +1,8 @@
 {
-  "versionCode": 343,
-  "versionName": "1.85-rc217",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc217/Frame3D-quest.apk",
-  "sha256": "3d5c42f4c57e0db8957dd6a2cbb075fb1007696ea48f7b363040be846c6bb6e5",
-  "sizeBytes": 225306430,
-  "notes": "New Aurora palace map replaces the old Aurora. Lounge V10 replaces the old lounge. Lighter map downloads. Golden sunset and galaxy skies for the lounge. Not yet tested on a headset."
+  "versionCode": 344,
+  "versionName": "1.85-rc218",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc218/Frame3D-quest.apk",
+  "sha256": "2e6cd35d9b56bb991a3d9abd80fb7be7c1d49dc1a31ab4303a3a5badf8f253bb",
+  "sizeBytes": 225327918,
+  "notes": "Smoother VR games, sharper 180 and 360 films, paused video changes at once with 2D, 3D and SBS, smooth nav bar, Cancel for voice and every download, Back closes the open menu first. Not yet tested on a headset."
 }
