@@ -1,8 +1,8 @@
 {
-  "versionCode": 345,
-  "versionName": "1.85-rc219",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc219/Frame3D-quest.apk",
-  "sha256": "7d6507a6252b762a171f8bd4dd473c714497c6bac6a02b69d04ea8ad16f034b2",
-  "sizeBytes": 225339602,
-  "notes": "Steadier ground in VR games, 180 films on VR sites drawn once per frame, 2D is flat at once, films resume after Wi-Fi drops, private tabs stay private between 2D and VR, and many fixes across the app. Not yet tested on a headset."
+  "versionCode": 346,
+  "versionName": "1.85-rc220",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc220/Frame3D-quest.apk",
+  "sha256": "2ab09cba7e866f1938b954d101e442485eb32b085f5efb552ada9fbd1e2a2763",
+  "sizeBytes": 225347442,
+  "notes": "Steadier motion in VR games, 180 and 360 films turn up and down to 80 degrees and stay straight, recentring keeps the film in front, films on VR sites start by themselves, and less work during VR. Not yet tested on a headset."
 }
