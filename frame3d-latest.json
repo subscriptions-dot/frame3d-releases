@@ -1,8 +1,8 @@
 {
-  "versionCode": 346,
-  "versionName": "1.85-rc220",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc220/Frame3D-quest.apk",
-  "sha256": "2ab09cba7e866f1938b954d101e442485eb32b085f5efb552ada9fbd1e2a2763",
-  "sizeBytes": 225347442,
-  "notes": "Steadier motion in VR games, 180 and 360 films turn up and down to 80 degrees and stay straight, recentring keeps the film in front, films on VR sites start by themselves, and less work during VR. Not yet tested on a headset."
+  "versionCode": 347,
+  "versionName": "1.85-rc221",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc221/Frame3D-quest.apk",
+  "sha256": "7e9f8abe37168021be9f5789e5fa7fcd3da299f3524ce5353bc1e4f8dbf7e28f",
+  "sizeBytes": 225349862,
+  "notes": "Ad blocking and tracker protection now really work, films go on after the headset was off, leaving cinema keeps your 3D and map, steadier heavy VR games, voice stops when a game or the Meta menu opens, and many small fixes. Not yet tested on a headset."
 }
