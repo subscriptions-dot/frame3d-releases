@@ -1,8 +1,8 @@
 {
-  "versionCode": 344,
-  "versionName": "1.85-rc218",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc218/Frame3D-quest.apk",
-  "sha256": "2e6cd35d9b56bb991a3d9abd80fb7be7c1d49dc1a31ab4303a3a5badf8f253bb",
-  "sizeBytes": 225327918,
-  "notes": "Smoother VR games, sharper 180 and 360 films, paused video changes at once with 2D, 3D and SBS, smooth nav bar, Cancel for voice and every download, Back closes the open menu first. Not yet tested on a headset."
+  "versionCode": 345,
+  "versionName": "1.85-rc219",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc219/Frame3D-quest.apk",
+  "sha256": "7d6507a6252b762a171f8bd4dd473c714497c6bac6a02b69d04ea8ad16f034b2",
+  "sizeBytes": 225339602,
+  "notes": "Steadier ground in VR games, 180 films on VR sites drawn once per frame, 2D is flat at once, films resume after Wi-Fi drops, private tabs stay private between 2D and VR, and many fixes across the app. Not yet tested on a headset."
 }
