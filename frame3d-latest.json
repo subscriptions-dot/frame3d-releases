@@ -1,8 +1,8 @@
 {
-  "versionCode": 351,
-  "versionName": "1.85-rc225",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc225/Frame3D-quest.apk",
-  "sha256": "d9fe220e41060bc9a85079c7a240d13d09776478a316682854f8b6e5a0e20765",
-  "sizeBytes": 175683053,
-  "notes": "Web pages start to open sooner, and tabs from last time no longer slow the start. 3D without a map runs at a steady 72 Hz when the headset cannot fill 90. A film that begins on black keeps its 3D. Reports now say how long each page took. Not yet tested on a headset."
+  "versionCode": 352,
+  "versionName": "1.85-rc226",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc226/Frame3D-quest.apk",
+  "sha256": "6a8c66904096361ff57c8ce6d4f473816b6e9a1e2acfcb35554f386e0fb5c4e0",
+  "sizeBytes": 176611653,
+  "notes": "New app icon. New first-run tour that shows 3D, the maps, the main controller buttons and privacy. Not yet tested on a headset."
 }
