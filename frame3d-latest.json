@@ -1,8 +1,8 @@
 {
-  "versionCode": 349,
-  "versionName": "1.85-rc223",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc223/Frame3D-quest.apk",
-  "sha256": "47aede6be17751fc481f5ce505707d2be6bff1f26a38b080a4b6cecc51a45c68",
-  "sizeBytes": 182292879,
-  "notes": "In a site's own VR every trigger press now counts as a click, and the controller pointer no longer reloads after a short dropout. YouTube video is larger in the window, messages no longer cover the Play button, hidden tabs use less memory, and the download is smaller. Not yet tested on a headset."
+  "versionCode": 350,
+  "versionName": "1.85-rc224",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc224/Frame3D-quest.apk",
+  "sha256": "8845836c25b7d3de91cea9ab0c8235a4b5b331abcee8eeec4afc5ec3f63873aa",
+  "sizeBytes": 175681385,
+  "notes": "Pages and adverts no longer open tabs you did not press for: a message offers Open instead. In site VR two quick presses count as two clicks. Films stay 3D after a long pause, a window you placed stays where it is, more settings can be reset, and the download is smaller. Not yet tested on a headset."
 }
