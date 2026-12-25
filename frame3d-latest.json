@@ -1,8 +1,8 @@
 {
-  "versionCode": 352,
-  "versionName": "1.85-rc226",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc226/Frame3D-quest.apk",
-  "sha256": "6a8c66904096361ff57c8ce6d4f473816b6e9a1e2acfcb35554f386e0fb5c4e0",
-  "sizeBytes": 176611653,
-  "notes": "New app icon. New first-run tour that shows 3D, the maps, the main controller buttons and privacy. Not yet tested on a headset."
+  "versionCode": 353,
+  "versionName": "1.86-rc227",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.86-rc227/Frame3D-quest.apk",
+  "sha256": "3ac1aba395d428a3a460f4155a0811b3c2280979622184964b77e45622a6a75e",
+  "sizeBytes": 176686783,
+  "notes": "Calmer way into AI 3D from the window, clearer buttons, Maps card without scrolling, tour of the Immersive view and extensions, Send report fixed, more fixes. Not yet tested on a headset."
 }
