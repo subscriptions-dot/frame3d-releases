@@ -1,8 +1,8 @@
 {
-  "versionCode": 347,
-  "versionName": "1.85-rc221",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc221/Frame3D-quest.apk",
-  "sha256": "7e9f8abe37168021be9f5789e5fa7fcd3da299f3524ce5353bc1e4f8dbf7e28f",
-  "sizeBytes": 225349862,
-  "notes": "Ad blocking and tracker protection now really work, films go on after the headset was off, leaving cinema keeps your 3D and map, steadier heavy VR games, voice stops when a game or the Meta menu opens, and many small fixes. Not yet tested on a headset."
+  "versionCode": 348,
+  "versionName": "1.85-rc222",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.85-rc222/Frame3D-quest.apk",
+  "sha256": "acec0fe8cb9e78d3c6ad0f5a32d7d55c54233237adb797c7026862753efb28bd",
+  "sizeBytes": 225381788,
+  "notes": "Laying tilt: tip the map up for watching lying down. VR games start where you look and drop fewer frames, pages open with less jerking, a film closes when you press Home, Play tries again after an error, messages show on the bar during films, and Close and Back buttons no longer scroll away. Not yet tested on a headset."
 }
