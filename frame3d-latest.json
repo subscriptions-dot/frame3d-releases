@@ -1,8 +1,8 @@
 {
-  "versionCode": 357,
-  "versionName": "1.88-rc231",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.88-rc231/Frame3D-quest.apk",
-  "sha256": "85975bd9a0d1d4dc8570e987dad286682db3ad67534dd4b0e37556e958b513ba",
-  "sizeBytes": 176698619,
-  "notes": "Not on this site, on a game's controller card, can now be undone: at once, or in Settings, Privacy, Sites. Also the fixes of 356 for 180 and 360 degree films. Not yet tested on a headset."
+  "versionCode": 359,
+  "versionName": "1.88-rc233",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.88-rc233/Frame3D-quest.apk",
+  "sha256": "c9b2228cfc4ed5871ccd3cfe389cee56d61c65da52aee7213f12d9d24cd6f5a4",
+  "sizeBytes": 176703299,
+  "notes": "180 and 360 films: black picture and crooked turning fixed, the stick only looks left, right, up and down, Left and Right buttons for hands. The video found card is gone. heyvr games no longer stay on LOADING. Extensions: a clean install question and true warnings. Not yet tested on a headset."
 }
