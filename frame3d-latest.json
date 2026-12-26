@@ -1,8 +1,8 @@
 {
-  "versionCode": 354,
-  "versionName": "1.87-rc228",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.87-rc228/Frame3D-quest.apk",
-  "sha256": "e64d84d642442aaa316d159b0cc5f196519f467a184950d91b174e112c2d3993",
-  "sizeBytes": 176688667,
-  "notes": "Problem reports now say how slow it was and on which map: frames per second, longest frame, memory. Everything from 1.86 is in it. Not yet tested on a headset."
+  "versionCode": 355,
+  "versionName": "1.87-rc229",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.87-rc229/Frame3D-quest.apk",
+  "sha256": "509083bd652861943f70d953f96052646c4abea7c64544dd8f44c7d2df854599",
+  "sizeBytes": 176694843,
+  "notes": "The tour now shows the Immersive view button exactly where the app has it. Problem reports also say when a page opened slowly or an extension failed, never which one. Not yet tested on a headset."
 }
