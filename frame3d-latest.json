@@ -1,8 +1,8 @@
 {
-  "versionCode": 353,
-  "versionName": "1.86-rc227",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.86-rc227/Frame3D-quest.apk",
-  "sha256": "3ac1aba395d428a3a460f4155a0811b3c2280979622184964b77e45622a6a75e",
-  "sizeBytes": 176686783,
-  "notes": "Calmer way into AI 3D from the window, clearer buttons, Maps card without scrolling, tour of the Immersive view and extensions, Send report fixed, more fixes. Not yet tested on a headset."
+  "versionCode": 354,
+  "versionName": "1.87-rc228",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.87-rc228/Frame3D-quest.apk",
+  "sha256": "e64d84d642442aaa316d159b0cc5f196519f467a184950d91b174e112c2d3993",
+  "sizeBytes": 176688667,
+  "notes": "Problem reports now say how slow it was and on which map: frames per second, longest frame, memory. Everything from 1.86 is in it. Not yet tested on a headset."
 }
