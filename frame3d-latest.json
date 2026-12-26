@@ -1,8 +1,8 @@
 {
-  "versionCode": 356,
-  "versionName": "1.88-rc230",
-  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.88-rc230/Frame3D-quest.apk",
-  "sha256": "d247d2584a34848824329bf0b9be8705165a0aee37618612808d12b67154b133",
-  "sizeBytes": 176698583,
-  "notes": "360 and 180 degree films: the picture no longer turns upside down, left and right stay level after you turn your head, the stick looks the way you push it, and a 180 film no longer turns away into black. Not yet tested on a headset."
+  "versionCode": 357,
+  "versionName": "1.88-rc231",
+  "url": "https://github.com/subscriptions-dot/frame3d-releases/releases/download/v1.88-rc231/Frame3D-quest.apk",
+  "sha256": "85975bd9a0d1d4dc8570e987dad286682db3ad67534dd4b0e37556e958b513ba",
+  "sizeBytes": 176698619,
+  "notes": "Not on this site, on a game's controller card, can now be undone: at once, or in Settings, Privacy, Sites. Also the fixes of 356 for 180 and 360 degree films. Not yet tested on a headset."
 }
